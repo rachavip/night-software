@@ -1,0 +1,6 @@
+# 编译中间产物
+*.o
+res_*.rc
+out_*.exe
+checkdeps.exe
+testenv/
